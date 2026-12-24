@@ -1,14 +1,21 @@
 {
   "name": "paseo-terminal-voice",
   "private": true,
-  "version": "0.0.0",
+  "version": "0.1.0",
+  "description": "Dictate into terminals such as Claude Code and Codex with your keyboard's own microphone.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/bearyjd/paseo-terminal-voice.git"
+  },
   "files": [
     "paseo-plugin.json",
     "OVERVIEW.md",
     "OVERVIEW.*.md",
     "index.client.ts",
     "index.client.tsx",
-    "client/"
+    "client/",
+    "assets/"
   ],
   "scripts": {
     "typecheck": "tsc --noEmit",

@@ -1,5 +1,13 @@
 {
   "id": "terminal-voice",
   "name": "Terminal voice typing",
-  "requirements": { "paseo": ">=0.22.1" }
+  "description": "Dictate into terminals such as Claude Code and Codex with your keyboard's own microphone.",
+  "icon": "assets/icon.png",
+  "media": [
+    "assets/screenshot.png",
+    "assets/wide.png"
+  ],
+  "requirements": {
+    "paseo": ">=0.22.1"
+  }
 }

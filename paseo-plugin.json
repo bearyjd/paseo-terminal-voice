@@ -1,0 +1,5 @@
+{
+  "id": "terminal-voice",
+  "name": "Terminal voice typing",
+  "requirements": { "paseo": ">=0.22.1" }
+}
